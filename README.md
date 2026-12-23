@@ -13,14 +13,14 @@
 
 </div>
 
-<p align="center">
-  <a href="https://github.com/3izt00-cmd/twss/releases/download/tv/twss.apk"><b>Android TV ⬇ حمّله للشاشة</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/3izt00-cmd/twss"><b>الكود Source</b></a>
-</p>
+<p align="center"><a href="https://github.com/3izt00-cmd/twss/releases/download/tv/twss.apk"><b>حمّله للشاشة</b></a></p>
+
+<p align="center"><a href="https://github.com/3izt00-cmd/twss"><b>كود التطبيق</b></a></p>
 
 ---
 
 A movie and TV show app for iPhone, Android and Android TV, in Arabic and English. It comes with no addons included.
+
+[Download for Android TV](https://github.com/3izt00-cmd/twss/releases/download/tv/twss.apk) · [Source code](https://github.com/3izt00-cmd/twss)
 
 Based on [Nuvio](https://github.com/NuvioMedia/NuvioMobile) (GPL-3.0). Not an official Nuvio app.
