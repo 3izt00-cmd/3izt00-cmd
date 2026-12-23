@@ -1,16 +1,26 @@
-## Hi there 👋
+<p align="center"><img src="banner.png" alt="That's What She Said" width="100%"></p>
 
-<!--
-**3izt00-cmd/3izt00-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div dir="rtl" align="right">
 
-Here are some ideas to get you started:
+تطبيق أفلام ومسلسلات للايفون والاندرويد والشاشة، بالعربي والإنجليزي.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- مكتبة لأفلامك ومسلسلاتك، ويكمّل لك من وين وقفت
+- تقييماتك من لتربوكسد، ومراجعات تكتبها أنت
+- صفحة لك فيها أفضل أربعة، وتشوف مراجعات أصحابك
+- ألوان وخطوط وخلفيات تختارها
+
+التطبيق ينزل بدون إضافات. أنت تضيف اللي تبيه.
+
+</div>
+
+<p align="center">
+  <a href="https://github.com/3izt00-cmd/twss/releases/download/tv/twss.apk"><b>Android TV ⬇ حمّله للشاشة</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/3izt00-cmd/twss"><b>الكود Source</b></a>
+</p>
+
+---
+
+A movie and TV show app for iPhone, Android and Android TV, in Arabic and English. It comes with no addons included.
+
+Based on [Nuvio](https://github.com/NuvioMedia/NuvioMobile) (GPL-3.0). Not an official Nuvio app.
