@@ -1,26 +1,18 @@
 <p align="center"><img src="banner-office.png" alt="That's What She Said" width="100%"></p>
 
-<div dir="rtl" align="right">
+A movie and TV show app for iPhone, Android and Android TV, in Arabic and English.
 
-تطبيق أفلام ومسلسلات للايفون والاندرويد والشاشة، بالعربي والإنجليزي.
+- A library for your movies and shows that picks up where you left off
+- Your Letterboxd ratings, plus reviews you write yourself
+- A page of your own with your top four, and your friends' reviews
+- Colors, fonts and backgrounds you choose
 
-- مكتبة لأفلامك ومسلسلاتك، ويكمّل لك من وين وقفت
-- تقييماتك من لتربوكسد، ومراجعات تكتبها أنت
-- صفحة لك فيها أفضل أربعة، وتشوف مراجعات أصحابك
-- ألوان وخطوط وخلفيات تختارها
+The app comes with no addons. You add the ones you want.
 
-التطبيق ينزل بدون إضافات. أنت تضيف اللي تبيه.
+**[Download for Android TV](https://github.com/3izt00-cmd/twss/releases/download/tv/twss.apk)**
 
-</div>
-
-<p align="center"><a href="https://github.com/3izt00-cmd/twss/releases/download/tv/twss.apk"><b>حمّله للشاشة</b></a></p>
-
-<p align="center"><a href="https://github.com/3izt00-cmd/twss"><b>كود التطبيق</b></a></p>
+**[Source code](https://github.com/3izt00-cmd/twss)**
 
 ---
-
-A movie and TV show app for iPhone, Android and Android TV, in Arabic and English. It comes with no addons included.
-
-[Download for Android TV](https://github.com/3izt00-cmd/twss/releases/download/tv/twss.apk) · [Source code](https://github.com/3izt00-cmd/twss)
 
 Based on [Nuvio](https://github.com/NuvioMedia/NuvioMobile) (GPL-3.0). Not an official Nuvio app.
