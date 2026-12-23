@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.png" alt="That's What She Said" width="100%"></p>
+<p align="center"><img src="banner-office.png" alt="That's What She Said" width="100%"></p>
 
 <div dir="rtl" align="right">
 
